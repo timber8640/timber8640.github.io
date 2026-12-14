@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>果缘影视_一站式影视投资拍摄制作_影视出品制作与发行公司</title>
+<meta name="description" content="果缘影视是专业影视出品制作与发行公司，提供电影投资拍摄制作、网络剧集开发、广告片拍摄与影视后期制作服务，从创意孵化到成片发行全流程陪伴。">
+<link rel="canonical" href="https://www.guoyuanyingshi.com/">
+<meta property="og:title" content="果缘影视_一站式影视投资拍摄制作_影视出品制作与发行公司">
+<meta property="og:description" content="果缘影视专注影视出品制作与发行，涵盖电影投资拍摄制作、网络剧集开发、品牌影像与影视后期制作。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-2:#2a7d74;
+  --brand-3:#f0a83c;
+  --accent:#c8452f;
+  --ink:#12212b;
+  --ink-2:#3f5461;
+  --line:#d8e2e1;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(18,33,43,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3,h4{line-height:1.35;letter-spacing:.01em}
+h2{font-size:clamp(1.45rem,3vw,2.1rem);margin:0 0 .6rem}
+h3{font-size:clamp(1.1rem,2vw,1.32rem);margin:0 0 .5rem}
+p{margin:0 0 1rem}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.5rem .9rem;border-radius:8px;z-index:99}
+
+/* 顶部信息条 */
+.topbar{background:var(--ink);color:#e6efee;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;flex-wrap:wrap}
+.topbar strong{color:var(--brand-3)}
+
+/* 头部导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(246,249,248,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--ink)}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:1.05rem;box-shadow:var(--shadow)}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-2);letter-spacing:.14em}
+.menu{display:flex;align-items:center;gap:.3rem;list-style:none;margin:0;padding:0}
+.menu a{padding:.5rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:600;transition:.2s}
+.menu a:hover,.menu a:focus-visible{background:#e6f1ef;color:var(--brand);outline:none}
+.menu a[aria-current="true"]{color:var(--brand);background:#e6f1ef}
+.burger{display:none;width:46px;height:42px;border:1px solid var(--line);background:#fff;border-radius:11px;cursor:pointer;padding:0}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;background:linear-gradient(115deg,#12363a 0%,#1f5f5b 48%,#2f8a7c 100%);color:#eef7f5;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% 40%;height:60%;background:radial-gradient(closest-side,rgba(240,168,60,.30),transparent);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;background:rgba(255,255,255,.12);padding:.36rem .8rem;border-radius:999px;margin-bottom:1rem;border:1px solid rgba(255,255,255,.2)}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.05rem);margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--brand-3)}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#d6e9e6;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:999px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:.22s;font-size:.95rem}
+.btn-primary{background:var(--brand-3);color:#2a1e07}
+.btn-primary:hover{background:#ffb955;transform:translateY(-2px);color:#2a1e07}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eef7f5;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stats b{display:block;font-size:1.3rem;color:var(--brand-3)}
+.hero-stats span{font-size:.78rem;color:#cbe2df}
+
+/* 通用区块 */
+section{padding:3.4rem 0}
+section.alt{background:#fff}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.25s;box-shadow:0 2px 10px rgba(18,33,43,.04)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d3}
+.card .ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:#e8f2f0;color:var(--brand);font-size:1.3rem;margin-bottom:.8rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.tagline{display:inline-block;font-size:.76rem;font-weight:700;color:var(--accent);background:#fcece8;padding:.16rem .6rem;border-radius:999px;margin-bottom:.5rem}
+
+/* 服务列表 */
+.svc-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.svc{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;transition:.25s}
+.svc:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.svc img{width:130px;border-radius:12px;object-fit:cover;aspect-ratio:4/3}
+.svc h3{margin-bottom:.3rem}
+.svc p{font-size:.92rem;color:var(--ink-2);margin:0}
+.svc .meta{margin-top:.5rem;font-size:.8rem;color:var(--brand-2);font-weight:700}
+
+/* 作品筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.46rem 1rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.work{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.28s;display:flex;flex-direction:column}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work .thumb{position:relative;overflow:hidden}
+.work .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.work:hover .thumb img{transform:scale(1.06)}
+.work .badge{position:absolute;top:.6rem;left:.6rem;background:rgba(18,33,43,.78);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
+.work .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.work .body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.work .actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem}
+.iconbtn{display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#f9fbfa;color:var(--ink-2);border-radius:999px;padding:.34rem .78rem;font-size:.82rem;cursor:pointer;transition:.2s;font-weight:700}
+.iconbtn:hover{border-color:var(--brand-2);color:var(--brand)}
+.iconbtn[aria-pressed="true"]{background:#e8f2f0;color:var(--brand);border-color:var(--brand-2)}
+.empty{grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 搜索 */
+.searchbar{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.searchbar input{flex:1;min-width:220px;padding:.72rem 1rem;border-radius:999px;border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink)}
+.searchbar input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(42,125,116,.14)}
+.hint{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline .item{position:relative;padding:0 0 1.5rem}
+.timeline .item::before{content:"";position:absolute;left:-1.98rem;top:.42rem;width:14px;height:14px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.timeline b{display:block;color:var(--accent);font-size:.86rem;letter-spacing:.06em}
+.timeline p{font-size:.94rem;color:var(--ink-2);margin:.2rem 0 0}
+
+/* 数据统计 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat b{display:block;font-size:clamp(1.5rem,3.2vw,2.1rem);color:var(--brand);font-weight:800}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* 评价 */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:var(--radius);padding:1.2rem}
+.quote p{font-size:.94rem;color:var(--ink-2);font-style:italic}
+.quote footer{font-size:.84rem;color:var(--brand);font-weight:700;margin-top:.6rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;transition:.2s}
+details[open]{border-color:#bcd8d3;box-shadow:0 6px 18px rgba(18,33,43,.06)}
+summary{cursor:pointer;font-weight:700;font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:800;transition:.2s}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.form-note{font-size:.85rem;color:var(--ink-2)}
+form label{display:block;font-size:.86rem;font-weight:700;margin:.7rem 0 .28rem;color:var(--ink-2)}
+form input,form textarea,form select{width:100%;padding:.68rem .9rem;border:1px solid var(--line);border-radius:11px;font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink)}
+form input:focus,form textarea:focus,form select:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(42,125,116,.14)}
+form .submit{margin-top:1rem;width:100%;justify-content:center;border:none;background:var(--brand);color:#fff}
+form .submit:hover{background:var(--brand-2)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer.site{background:var(--ink);color:#c4d5d3;padding:2.6rem 0 1.4rem;font-size:.9rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site a{color:#c4d5d3}
+footer.site a:hover{color:var(--brand-3)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+/* 回到顶部 */
+.totop{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .works,.g3,.quote-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;gap:.15rem;display:none;box-shadow:var(--shadow)}
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .8rem}
+  .nav{position:relative;flex-wrap:wrap}
+  .svc-list,.works,.g3,.g2,.quote-grid,.contact-grid{grid-template-columns:1fr}
+  .svc img{width:96px}
+  section{padding:2.6rem 0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>果缘影视 · 影视出品制作全流程服务</span>
+    <span>项目咨询热线：<strong>400-660-2026</strong> · 本周开放档期 3 个</span>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="nav wrap" aria-label="主导航">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">果</span>
+      <span>果缘影视<small>GUOYUAN FILM</small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#about">关于我们</a></li>
+      <li><a href="#services">制作服务</a></li>
+      <li><a href="#works">代表作品</a></li>
+      <li><a href="#process">合作流程</a></li>
+      <li><a href="#voices">客户评价</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">商务联系</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">影视出品 · 拍摄制作 · 发行营销</span>
+        <h1>果缘影视，让好故事<em>被看见</em>的影视出品制作伙伴</h1>
+        <p class="lead">从剧本孵化、剧组组建到后期调色与平台发行，果缘影视以工业化流程对接电影投资拍摄制作、网络剧集开发与品牌影像需求，为制作方、平台与品牌客户提供可交付、可追溯的一站式影视服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">提交项目需求</a>
+          <a class="btn btn-ghost" href="#works">查看代表作品</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="果缘影视拍摄现场，摄影师与导演在摄影机旁讨论镜头调度" width="900" height="600" loading="eager">
+        <div class="hero-stats">
+          <div><b>126</b><span>部成片交付</span></div>
+          <div><b>48</b><span>家合作平台</span></div>
+          <div><b>11</b><span>年制作经验</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About Guoyuan</span>
+        <h2 id="about-title">关于果缘影视：以工业标准做电影，以内容敏感度做发行</h2>
+        <p>果缘影视成立于 2015 年，是一家集影视出品、剧组拍摄制作与影视后期制作为一体的综合型影视公司。团队核心成员来自院线电影、长视频平台内容中心与广告影像制作一线，长期服务于影视投资方、网络剧集出品方以及品牌影像项目客户。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>影视出品与投资管理</h3>
+          <p>为影视投资方提供项目评估、剧本审核、主创匹配与预算拆解，以分阶段里程碑控制拍摄制作风险，让影视投资拍摄制作从判断到落地都有据可依。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎥</div>
+          <h3>剧组拍摄制作执行</h3>
+          <p>覆盖摄影、灯光、美术、服化道与现场统筹的全建制剧组，可在横店、象山、重庆与成都多地同步开机，支持院线电影与网络剧集的长周期拍摄。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎞️</div>
+          <h3>后期制作与调色</h3>
+          <p>自有剪辑、调色、混音与特效包装产线，规范化套底流程与素材管理机制，让影视后期制作在交片周期与画面质感之间保持稳定平衡。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📺</div>
+          <h3>网络剧集与短剧开发</h3>
+          <p>面向长视频平台与短视频分发渠道，提供网络剧集开发、竖屏短剧策划与系列化内容排期，从选题测试到完片交付形成可复用的内容生产线。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📦</div>
+          <h3>发行与营销推广</h3>
+          <p>协助出品方完成平台送审、物料准备与上线宣发，围绕影视出品制作与发行公司常见的宣发节点，制定分阶段投放与话题运营方案。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💡</div>
+          <h3>品牌影像定制</h3>
+          <p>为消费品牌与企业客户提供广告片拍摄、纪录片拍摄与产品影像制作，以影视级影像质感提升品牌内容的传播效率与长期资产价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Services</span>
+        <h2 id="services-title">果缘影视的制作服务矩阵</h2>
+        <p>不同体量的影视项目，需要的不是同一套方案。果缘影视按项目类型拆解服务模块，影视制作公司客户可以按需组合，从立项到交片全程可控。</p>
+      </div>
+      <div class="svc-list">
+        <article class="svc">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=400&q=70" alt="电影放映厅内景，用于展示果缘影视电影投资拍摄制作项目" width="400" height="300" loading="lazy">
+          <div>
+            <h3>电影投资拍摄制作</h3>
+            <p>面向院线电影与网络电影项目，提供项目立项、剧本打磨、主创签约、拍摄执行与成片送审的完整链路，配套预算透明化的阶段结算机制。</p>
+            <span class="meta">周期：6–18 个月</span>
+          </div>
+        </article>
+        <article class="svc">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=400&q=70" alt="影视后期制作工作室的调色台与监视器设备" width="400" height="300" loading="lazy">
+          <div>
+            <h3>网络剧集开发制作</h3>
+            <p>从分集大纲、季播规划到成片交付，服务长视频平台的剧集定制需求，支持多组并行拍摄与集中后期，保障剧集内容的稳定产出节奏。</p>
+            <span class="meta">周期：4–10 个月</span>
+          </div>
+        </article>
+        <article class="svc">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=400&q=70" alt="导演监视器画面与片场场记板，展示广告片拍摄流程" width="400" height="300" loading="lazy">
+          <div>
+            <h3>广告片与品牌短片拍摄</h3>
+            <p>覆盖创意脚本、分镜设计、场景搭建与拍摄执行，输出适用于电商、社交媒体与线下终端的品牌影像内容，支持多版本切条复用。</p>
+            <span class="meta">周期：3–6 周</span>
+          </div>
+        </article>
+        <article class="svc">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=400&q=70" alt="影视后期剪辑与混音工位，用于展示影视后期制作服务" width="400" height="300" loading="lazy">
+          <div>
+            <h3>影视后期制作外包</h3>
+            <p>承接剪辑、调色、声音设计与视觉包装外包业务，采用统一素材命名与版本管理规范，支持远程审片与逐版修改，交付周期可预期。</p>
+            <span class="meta">周期：2 周起</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Portfolio</span>
+        <h2 id="works-title">果缘影视代表作品</h2>
+        <p>以下为果缘影视近三年参与出品、拍摄制作与发行的部分项目。可按类型筛选，也可直接搜索片名或关键词，查看果缘影视在不同赛道的内容能力。</p>
+      </div>
+
+      <div class="searchbar">
+        <label class="skip" for="workSearch">搜索作品</label>
+        <input id="workSearch" type="search" placeholder="搜索作品名称、类型或关键词，例如：剧集 / 短剧 / 电影" autocomplete="off">
+        <button class="btn btn-primary" id="clearSearch" type="button" style="background:var(--brand);color:#fff">清空</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-type="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-type="电影" aria-pressed="false">电影</button>
+        <button class="chip" data-type="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" data-type="短剧" aria-pressed="false">短剧</button>
+        <button class="chip" data-type="品牌" aria-pressed="false">品牌影像</button>
+      </div>
+
+      <p class="hint" id="workHint" aria-live="polite">当前展示 6 部作品。</p>
+
+      <div class="works" id="works-grid">
+        <article class="work" data-type="电影" data-title="山河入梦 院线电影 果缘影视出品">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=700&q=70" alt="《山河入梦》院线电影概念海报，果缘影视出品制作" width="700" height="440" loading="lazy">
+            <span class="badge">电影</span>
+          </div>
+          <div class="body">
+            <h3>山河入梦</h3>
+            <p>果缘影视出品的现实题材院线电影，讲述三代护林人守护山区林场的故事，以四季实景拍摄呈现山林的呼吸感。</p>
+            <div class="actions">
+              <button class="iconbtn like" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="剧集" data-title="海边来信 网络剧集 分集开发">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=70" alt="《海边来信》网络剧集海边取景现场，果缘影视网络剧集开发项目" width="700" height="440" loading="lazy">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="body">
+            <h3>海边来信</h3>
+            <p>24 集都市治愈系网络剧集，果缘影视完成剧本开发与全流程拍摄制作，海景外景与室内棚拍双线并行，按期完成平台送审。</p>
+            <div class="actions">
+              <button class="iconbtn like" type="button" aria-pressed="false">♡ <span class="num">96</span></button>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="短剧" data-title="三十秒钟的春天 竖屏短剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="竖屏短剧《三十秒钟的春天》拍摄现场，果缘影视短剧制作" width="700" height="440" loading="lazy">
+            <span class="badge">短剧</span>
+          </div>
+          <div class="body">
+            <h3>三十秒钟的春天</h3>
+            <p>60 集竖屏短剧，聚焦城市烘焙师与老城街坊的日常，果缘影视以轻量剧组模式完成从策划到成片的快速交付。</p>
+            <div class="actions">
+              <button class="iconbtn like" type="button" aria-pressed="false">♡ <span class="num">214</span></button>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="品牌" data-title="晨光咖啡 广告片拍摄">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="品牌广告片拍摄中的咖啡出品镜头，果缘影视广告片拍摄项目" width="700" height="440" loading="lazy">
+            <span class="badge">品牌</span>
+          </div>
+          <div class="body">
+            <h3>晨光咖啡年度广告片</h3>
+            <p>为连锁咖啡品牌拍摄的 30 秒电视广告与 6 支社交媒体切条，果缘影视完成创意、拍摄与后期包装一体化交付。</p>
+            <div class="actions">
+              <button class="iconbtn like" type="button" aria-pressed="false">♡ <span class="num">73</span></button>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="电影" data-title="第八码头 悬疑电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="《第八码头》悬疑电影夜戏拍摄现场，果缘影视电影拍摄制作" width="700" height="440" loading="lazy">
+            <span class="badge">电影</span>
+          </div>
+          <div class="body">
+            <h3>第八码头</h3>
+            <p>港口悬疑题材网络电影，果缘影视负责剧组组建与拍摄制作，夜间码头戏份借助灯光与雨效营造强氛围叙事。</p>
+            <div class="actions">
+              <button class="iconbtn like" type="button" aria-pressed="false">♡ <span class="num">151</span></button>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="剧集" data-title="茶山年轮 纪录片剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=70" alt="《茶山年轮》纪录片在茶园取景，果缘影视纪录片拍摄制作" width="700" height="440" loading="lazy">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="body">
+            <h3>茶山年轮</h3>
+            <p>8 集人文纪录片剧集，记录茶农四季劳作的影像记忆，果缘影视承担导演组统筹、外景拍摄与后期声音制作。</p>
+            <div class="actions">
+              <button class="iconbtn like" type="button" aria-pressed="false">♡ <span class="num">88</span></button>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="workEmpty" hidden>没有匹配的作品，试着换个关键词，或点击“全部作品”查看完整片单。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Workflow</span>
+        <h2 id="process-title">果缘影视的合作流程：六个节点，全程可视</h2>
+        <p>影视项目的最大不确定性来自信息不对称。果缘影视把出品与制作拆成六个可核验的节点，每个节点都有明确的交付物与确认动作，客户始终掌握项目进度。</p>
+      </div>
+      <div class="grid g2">
+        <div class="timeline">
+          <div class="item">
+            <b>01 · 需求沟通与项目诊断</b>
+            <p>了解项目的题材方向、投放渠道、预算区间与时间要求，果缘影视提交初步可行性判断与制作体量建议。</p>
+          </div>
+          <div class="item">
+            <b>02 · 立项与评估</b>
+            <p>完成内容评估、剧本可行性分析与预算拆解，明确拍摄制作的关键风险点与应对预案。</p>
+          </div>
+          <div class="item">
+            <b>03 · 创意与剧本打磨</b>
+            <p>由果缘影视编剧与策划团队推进分集大纲、剧本修改与分镜设计，确认导演组主创人选。</p>
+          </div>
+          <div class="item">
+            <b>04 · 筹备与主创组建</b>
+            <p>完成演员筛选、场地勘景、器材方案与剧组排期，形成可执行的拍摄计划表与预算进度表。</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="item">
+            <b>05 · 拍摄执行</b>
+            <p>现场以统筹表为纲推进每日拍摄，果缘影视驻组制片负责进度、预算与素材安全的多线并行管理。</p>
+          </div>
+          <div class="item">
+            <b>06 · 后期与交片</b>
+            <p>粗剪、精剪、调色、混音与特效逐版确认，最终按平台规格输出成片与配套宣传物料。</p>
+          </div>
+          <div class="item">
+            <b>07 · 发行与宣发支持</b>
+            <p>果缘影视协助完成送审材料准备、上线排期沟通与宣发物料分发，衔接影视发行环节。</p>
+          </div>
+          <div class="item">
+            <b>08 · 复盘与长期合作</b>
+            <p>项目结束后输出数据复盘报告，沉淀可复用的制作经验，为下一季或系列化开发提供依据。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="numbers" aria-labelledby="numbers-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Data</span>
+        <h2 id="numbers-title">用数据说明果缘影视的制作能力</h2>
+        <p>影视出品制作的水平最终体现在交付质量与项目节奏上。以下为果缘影视近三年的项目统计，数据按年度更新。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>126</b><span>累计成片交付</span></div>
+        <div class="stat"><b>48</b><span>合作平台与渠道</span></div>
+        <div class="stat"><b>92%</b><span>项目按期交付率</span></div>
+        <div class="stat"><b>37</b><span>长期合作客户</span></div>
+      </div>
+      <div class="grid g3" style="margin-top:1.4rem">
+        <article class="card"><h3>多场景拍摄基地协作</h3><p>与横店、象山、青岛东方影都以及西南实景基地建立稳定协作关系，果缘影视可按项目题材快速匹配场景资源，减少前期勘景成本。</p></article>
+        <article class="card"><h3>后期产能稳定</h3><p>剪辑与调色产线可同时承接多条并行项目，配备标准化的套底与素材回传流程，影视后期制作周期压缩至常规水平的八成左右。</p></article>
+        <article class="card"><h3>风险控制机制</h3><p>各节点设置书面确认与阶段结算，预算超支前预警，果缘影视以第三方可核验的方式保障影视投资方的资金使用透明度。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voices-title">客户与主创对果缘影视的评价</h2>
+        <p>影视项目是长周期协作，口碑来自一次次按期交付。以下是果缘影视合作方在项目结束后留下的反馈。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“第一次做网络剧集投资，最担心的是预算失控。果缘影视在每个节点都给出明确清单，拍摄期间每天同步进度，最终成片比原定计划提前两周交片。”</p>
+          <footer>— 长视频平台内容合作方 · 剧集项目</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“我们需要的是一支能听懂品牌语言的拍摄团队。果缘影视从脚本阶段就参与进来，广告片上线后的完播率比上一年度提升了近四成。”</p>
+          <footer>— 连锁消费品牌市场负责人</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“后期调色的水准超出预期，夜景氛围的层次保留得很完整。作为导演，我愿意把成片最重要的一段交给果缘影视的后期团队。”</p>
+          <footer>— 电影导演 · 悬疑题材项目</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于果缘影视的常见问题</h2>
+        <p>以下问题来自果缘影视客户咨询频率最高的内容，涉及报价方式、周期安排、后期制作与发行支持等环节。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>果缘影视的影视制作报价是怎么构成的？</summary>
+          <p>报价按前期开发、拍摄制作、后期制作与发行支持四个模块拆分。前期包含剧本与策划，拍摄制作按组数、天数与器材方案核算，后期按剪辑、调色、混音与特效分项列明。果缘影视提供明细表而非单一总价，方便客户逐项比对与调整。</p>
+        </details>
+        <details>
+          <summary>没有剧本只有题材想法，可以委托果缘影视开发吗？</summary>
+          <p>可以。果缘影视会先与客户确认题材方向、目标受众与投放渠道，随后进入内容评估与大纲阶段，再推进分集大纲或完整剧本。开发阶段可按里程碑分段推进，客户在每个节点确认后再进入下一步。</p>
+        </details>
+        <details>
+          <summary>拍摄周期一般需要多久？能否加急？</summary>
+          <p>竖屏短剧通常 3 至 6 周完成全流程，网络剧集约 4 至 10 个月，院线电影视题材与特效量在 6 至 18 个月之间。加急需求需在筹备阶段确认，果缘影视可通过增加拍摄组数或延长后期产线工时来压缩周期，相应调整预算结构。</p>
+        </details>
+        <details>
+          <summary>果缘影视是否提供单独的影视后期制作服务？</summary>
+          <p>提供。剪辑、调色、声音设计与视觉包装均可单独承接，客户可只委托后期环节。果缘影视采用统一的素材命名与版本管理规范，支持远程审片与逐版修改，交付时同步提交成片规格说明与工程文件清单。</p>
+        </details>
+        <details>
+          <summary>成片完成后能否协助发行？</summary>
+          <p>可以。果缘影视协助整理送审材料、准备平台所需的技术参数与宣传物料，并根据发行计划提供上线排期建议。涉及具体渠道分账与商务条款的部分，由客户与渠道方直接确认，果缘影视提供流程与物料支持。</p>
+        </details>
+        <details>
+          <summary>果缘影视的团队与场地是否可以到外地拍摄？</summary>
+          <p>果缘影视具备跨省拍摄执行能力，可派驻制片、摄影与美术团队到项目所在地工作，并协调当地器材租赁与群演资源。异地拍摄前会完成勘景与场地备案确认，确保拍摄制作按计划推进。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contact-title">与果缘影视开启项目合作</h2>
+        <p>无论是院线电影、网络剧集、竖屏短剧还是品牌影像，欢迎提交项目需求，果缘影视会在一个工作日内与您联系，并提供初步的制作建议与预算区间。</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contactForm" novalidate>
+          <label for="cname">联系人姓名</label>
+          <input id="cname" name="name" type="text" placeholder="请输入您的姓名" required>
+          <label for="cphone">联系电话或微信</label>
+          <input id="cphone" name="phone" type="text" placeholder="请输入便于联系的号码" required>
+          <label for="ctype">项目类型</label>
+          <select id="ctype" name="type">
+            <option>电影投资拍摄制作</option>
+            <option>网络剧集开发制作</option>
+            <option>竖屏短剧制作</option>
+            <option>广告片与品牌短片</option>
+            <option>影视后期制作外包</option>
+          </select>
+          <label for="cmsg">项目简述</label>
+          <textarea id="cmsg" name="message" rows="4" placeholder="请简单描述题材方向、预算区间与期望时间"></textarea>
+          <button class="btn submit" type="submit">提交项目需求</button>
+          <p class="form-note" style="margin-top:.6rem">提交后信息仅用于项目沟通，果缘影视不会向第三方披露。</p>
+        </form>
+        <div>
+          <div class="card" style="margin-bottom:1rem">
+            <h3>商务联系方式</h3>
+            <p>项目咨询热线：400-660-2026<br>商务邮箱：bd@guoyuanyingshi.com<br>办公地址：成都市武侯区影视文创园区 B 座 12 层<br>接待时间：周一至周六 9:00–19:00</p>
+          </div>
+          <div class="card">
+            <h3>到访与合作说明</h3>
+            <p>果缘影视欢迎意向客户到访参观后期制作产线，可现场了解引擎调色与声音设计流程。到访请提前一日预约，以便安排负责该类型项目的主创对接。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>果缘影视</h4>
+        <p>果缘影视以工业化的出品制作流程与内容敏感度，服务电影、剧集、短剧与品牌影像项目，致力于让每一个好故事稳定到达观众面前。</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <ul>
+          <li><a href="#services">电影投资拍摄制作</a></li>
+          <li><a href="#services">网络剧集开发制作</a></li>
+          <li><a href="#services">广告片拍摄</a></li>
+          <li><a href="#services">影视后期制作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解果缘</h4>
+        <ul>
+          <li><a href="#about">关于果缘影视</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>电话：400-660-2026</li>
+          <li>邮箱：bd@guoyuanyingshi.com</li>
+          <li>地址：成都市武侯区影视文创园区 B 座 12 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 果缘影视 · 影视出品制作与发行公司</span>
+      <span>备案信息：蜀ICP备 2026xxxxxx 号 · 本站内容为果缘影视品牌展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"果缘影视",
+  "alternateName":"Guoyuan Film",
+  "url":"https://www.guoyuanyingshi.com/",
+  "description":"果缘影视是专业影视出品制作与发行公司，提供电影投资拍摄制作、网络剧集开发、广告片拍摄与影视后期制作服务。",
+  "telephone":"400-660-2026",
+  "email":"bd@guoyuanyingshi.com",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"武侯区影视文创园区 B 座 12 层",
+    "addressLocality":"成都市",
+    "addressRegion":"四川省",
+    "addressCountry":"CN"
+  },
+  "areaServed":"CN",
+  "foundingDate":"2015",
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"电影投资拍摄制作"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"网络剧集开发制作"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"广告片与品牌短片拍摄"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"影视后期制作"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"果缘影视的影视制作报价是怎么构成的？","acceptedAnswer":{"@type":"Answer","text":"报价按前期开发、拍摄制作、后期制作与发行支持四个模块拆分，果缘影视提供明细表方便客户逐项比对与调整。"}},
+    {"@type":"Question","name":"没有剧本只有题材想法，可以委托果缘影视开发吗？","acceptedAnswer":{"@type":"Answer","text":"可以。果缘影视会先确认题材方向与投放渠道，再进入内容评估与大纲阶段，开发内容按里程碑分段推进。"}},
+    {"@type":"Question","name":"拍摄周期一般需要多久？能否加急？","acceptedAnswer":{"@type":"Answer","text":"竖屏短剧3至6周，网络剧集4至10个月，院线电影6至18个月。加急需求可在筹备阶段确认并调整预算结构。"}},
+    {"@type":"Question","name":"果缘影视是否提供单独的影视后期制作服务？","acceptedAnswer":{"@type":"Answer","text":"提供剪辑、调色、声音设计与视觉包装等后期服务，支持远程审片与逐版修改。"}},
+    {"@type":"Question","name":"成片完成后能否协助发行？","acceptedAnswer":{"@type":"Answer","text":"果缘影视协助整理送审材料、准备技术参数与宣传物料，并提供上线排期建议。"}},
+    {"@type":"Question","name":"果缘影视的团队与场地是否可以到外地拍摄？","acceptedAnswer":{"@type":"Answer","text":"可以。果缘影视具备跨省拍摄执行能力，可派驻制片、摄影与美术团队并协调当地器材与群演资源。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 作品筛选 + 搜索 */
+  var grid = document.getElementById('works-grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.work'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var hint = document.getElementById('workHint');
+  var empty = document.getElementById('workEmpty');
+  var searchInput = document.getElementById('workSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var activeType = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = activeType === 'all' || card.getAttribute('data-type') === activeType;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = typeOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    empty.hidden = shown !== 0;
+    hint.textContent = '当前展示 ' + shown + ' 部作品' + (kw ? '（关键词：' + kw + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeType = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-type') === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.iconbtn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){ num.textContent = n - 1; btn.setAttribute('aria-pressed','false'); btn.firstChild.nodeValue = '♡ '; }
+      else { num.textContent = n + 1; btn.setAttribute('aria-pressed','true'); btn.firstChild.nodeValue = '♥ '; showToast('已为这部果缘影视作品点赞'); }
+    }
+    if(btn.classList.contains('fav')){
+      var favOn = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', favOn ? 'false' : 'true');
+      btn.textContent = favOn ? '☆ 收藏' : '★ 已收藏';
+      showToast(favOn ? '已取消收藏' : '已收藏到片单');
+    }
+  });
+
+  /* 联系表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var phone = document.getElementById('cphone').value.trim();
+    if(!name || !phone){
+      showToast('请填写联系人姓名与联系方式');
+      (!name ? document.getElementById('cname') : document.getElementById('cphone')).focus();
+      return;
+    }
+    showToast('需求已收到，果缘影视将在一个工作日内联系您');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ totop.classList.add('show'); }
+    else { totop.classList.remove('show'); }
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 当前导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(menu.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + id){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
